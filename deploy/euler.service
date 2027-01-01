@@ -1,0 +1,26 @@
+[Unit]
+Description=Euler Studio
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=euler
+Group=euler
+WorkingDirectory=/opt/euler
+ExecStart=/opt/euler/.venv/bin/python run.py --public --port 8108
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=EULER_INVITE_ONLY=1
+Environment=OMP_NUM_THREADS=3
+UMask=0077
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=300
+PrivateTmp=yes
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/euler/data
+
+[Install]
+WantedBy=multi-user.target

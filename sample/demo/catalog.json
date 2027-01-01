@@ -1,0 +1,374 @@
+[
+  {
+    "product_id": "8800100000000000003",
+    "title": "黄桃果肉罐头",
+    "category": "食品",
+    "keywords": "零食 水果 甜品 玻璃罐 200g",
+    "price": 1990,
+    "coupon_price": 1690,
+    "reference": {
+      "label": "芝麻官 | 200g黄桃罐头果蹲蹲系列无防腐剂水果罐头玻璃黄桃罐头",
+      "shop": "芝麻官食品官方旗舰店",
+      "sales30": "5万-10万",
+      "rate": 20,
+      "url": "https://www.chanxuan.com/goods/LgeWbsGKgpQQUDZRKaLWvedJDP8c8ztb.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000301",
+        "variant": "黄桃 · 200 克",
+        "images": [
+          "demo/2-0.jpg",
+          "demo/2-1.jpg"
+        ],
+        "facts": [
+          "一罐黄桃净含量二百克",
+          "橙色圆盖搭配浅黄色标签",
+          "转到正面就能看到水果图案"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000001",
+    "title": "双摇杆游戏手柄",
+    "category": "数码",
+    "keywords": "电脑 游戏 外设 PC Steam",
+    "price": 9990,
+    "coupon_price": 8990,
+    "reference": {
+      "label": "【一柄通吃】盖世小鸡启明星2适配地平线震感兼容Steam电脑PC",
+      "shop": "盖世小鸡官方旗舰店",
+      "sales30": "5万-10万",
+      "rate": 8.1,
+      "url": "https://www.chanxuan.com/goods/xn35AkLZJ60ffgwp-4__tSHtlO-Y6yH7.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000101",
+        "variant": "海盐蓝",
+        "images": [
+          "demo/0-0.jpg",
+          "demo/0-1.jpg"
+        ],
+        "facts": [
+          "蓝色游戏手柄搭配双摇杆",
+          "左边是白色的十字方向键",
+          "右边排着四颗彩色按键"
+        ]
+      },
+      {
+        "sku_id": "880010000000000000102",
+        "variant": "星云紫",
+        "images": [
+          "demo/0b-0.jpg",
+          "demo/0b-1.jpg"
+        ],
+        "facts": [
+          "紫色游戏手柄搭配双摇杆",
+          "左边是白色的十字方向键",
+          "右边排着四颗彩色按键"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000002",
+    "title": "柔色家用抽纸",
+    "category": "日用",
+    "keywords": "纸巾 纸抽 家居 百货 餐巾纸",
+    "price": 990,
+    "coupon_price": 790,
+    "reference": {
+      "label": "【拍3件享6包】漫花抽纸70抽*2包无印花抽纸实惠装抽纸实惠家用纸",
+      "shop": "漫花官方旗舰店",
+      "sales30": "10万+",
+      "rate": 9,
+      "url": "https://www.chanxuan.com/goods/bxZZe1DqO9M3tJMBv4goEOziB_hcMVPu.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000201",
+        "variant": "薄荷绿 · 70 抽",
+        "images": [
+          "demo/1-0.jpg",
+          "demo/1-1.jpg"
+        ],
+        "facts": [
+          "薄荷绿的抽纸包装清新明亮",
+          "每包七十抽，开口在顶部",
+          "底部印着起伏的波浪图案"
+        ]
+      },
+      {
+        "sku_id": "880010000000000000202",
+        "variant": "蜜桃粉 · 70 抽",
+        "images": [
+          "demo/1b-0.jpg",
+          "demo/1b-1.jpg"
+        ],
+        "facts": [
+          "蜜桃粉的抽纸包装柔和明亮",
+          "每包七十抽，开口在顶部",
+          "底部印着起伏的波浪图案"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000004",
+    "title": "珍珠面霜双罐装",
+    "category": "美妆",
+    "keywords": "面霜 护肤 乳霜 珍珠霜 120g",
+    "price": 4990,
+    "coupon_price": 4490,
+    "reference": {
+      "label": "【全新升级】美加净银耳珍珠霜120G*2滋养保湿面霜抗皱紧致护肤国货",
+      "shop": "美加净官方旗舰店",
+      "sales30": "10万+",
+      "rate": 24.05,
+      "url": "https://www.chanxuan.com/goods/Nhx3dpH39SEqQVIzYcFF2X34BMQT24vD.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000401",
+        "variant": "浅杏色 · 120 克 × 2",
+        "images": [
+          "demo/3-0.jpg",
+          "demo/3-1.jpg"
+        ],
+        "facts": [
+          "这套珍珠面霜是双罐装",
+          "单罐净含量一百二十克",
+          "杏色圆盖下有一圈金色装饰"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000005",
+    "title": "按动式中性笔",
+    "category": "文具",
+    "keywords": "办公 学生 签字笔 水笔 0.5",
+    "price": 990,
+    "coupon_price": 890,
+    "reference": {
+      "label": "【锦鲤限定按动中性笔】晨光顺滑速干ST学生0.5刷题考试笔专用国风",
+      "shop": "晨光官方旗舰店",
+      "sales30": "2.5万-5万",
+      "rate": 19,
+      "url": "https://www.chanxuan.com/goods/8qPWmDbnkY5BfQ6fM0Ba2JD25UcYwAL-.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000501",
+        "variant": "朱砂红 · 0.5 毫米",
+        "images": [
+          "demo/4-0.jpg",
+          "demo/4-1.jpg"
+        ],
+        "facts": [
+          "朱砂红笔身配上金色笔夹",
+          "这支中性笔采用按动设计",
+          "笔尖规格是零点五毫米"
+        ]
+      },
+      {
+        "sku_id": "880010000000000000502",
+        "variant": "墨水蓝 · 0.5 毫米",
+        "images": [
+          "demo/4b-0.jpg",
+          "demo/4b-1.jpg"
+        ],
+        "facts": [
+          "墨水蓝笔身配上金色笔夹",
+          "这支中性笔采用按动设计",
+          "笔尖规格是零点五毫米"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000006",
+    "title": "黑金细管睫毛膏",
+    "category": "美妆",
+    "keywords": "彩妆 眼妆 美容",
+    "price": 6900,
+    "coupon_price": 5900,
+    "reference": {
+      "label": "【一支顶5支】卡姿兰大眼睛睫毛膏持久新手卷翘不晕染不脱妆防水汗J",
+      "shop": "卡姿兰官方旗舰店",
+      "sales30": "10万+",
+      "rate": 30,
+      "url": "https://www.chanxuan.com/goods/tXXH3PSiV602HB4JYBKegpVGWbxAL2TK.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000601",
+        "variant": "曜石黑",
+        "images": [
+          "demo/5-0.jpg",
+          "demo/5-1.jpg"
+        ],
+        "facts": [
+          "这支睫毛膏采用黑色细管包装",
+          "管身中间有一圈金色装饰",
+          "圆柱形外壳搭配细长的盖子"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000007",
+    "title": "广式茶点小笼包",
+    "category": "食品",
+    "keywords": "早餐 点心 速食 包子 茶点",
+    "price": 2990,
+    "coupon_price": 2690,
+    "reference": {
+      "label": "【全家福任选6包】陶陶居广式茶点晚上充饥食品懒人早餐小笼包速食",
+      "shop": "陶陶居食品旗舰店",
+      "sales30": "5万-10万",
+      "rate": 14,
+      "url": "https://www.chanxuan.com/goods/u6dTVH9VYDZVfL9tpt5s5d0HL763BCxF.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000701",
+        "variant": "原味 · 4 只装",
+        "images": [
+          "demo/6-0.jpg",
+          "demo/6-1.jpg"
+        ],
+        "facts": [
+          "一笼摆着四只小笼包",
+          "圆圆的包身，顶部收成细褶",
+          "浅色面皮搭配竹制蒸笼"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000008",
+    "title": "柑橘果汁礼盒",
+    "category": "食品",
+    "keywords": "饮料 果汁 伴手礼 年货 饮品",
+    "price": 5990,
+    "coupon_price": 4990,
+    "reference": {
+      "label": "【年货节精装礼盒装】轻上五福临门果汁礼盒伴手礼聚餐果汁解腻饮品",
+      "shop": "轻上轻饮官方旗舰店",
+      "sales30": "5千-1万",
+      "rate": 20,
+      "url": "https://www.chanxuan.com/goods/13IxHhnxCklIWNxiaugZ3EvU7RJd6bIO.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000801",
+        "variant": "柑橘风味 · 礼盒装",
+        "images": [
+          "demo/7-0.jpg",
+          "demo/7-1.jpg"
+        ],
+        "facts": [
+          "这是柑橘风味的果汁礼盒",
+          "红色盒面印着橙黄色的水果",
+          "顶部配有金色提手"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000009",
+    "title": "清新薄荷牙膏",
+    "category": "日用",
+    "keywords": "口腔 洗漱 牙膏 清洁 个护",
+    "price": 3990,
+    "coupon_price": 3290,
+    "reference": {
+      "label": "【7天试用】俊小白色修美白牙膏 去黄祛口臭正品持久 家庭囤货好用",
+      "shop": "俊小白官方旗舰店",
+      "sales30": "5万-10万",
+      "rate": 30,
+      "url": "https://www.chanxuan.com/goods/zl-4lWVGBr1q3lEzniwhLXmq1xDa7lV6.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000000901",
+        "variant": "薄荷味",
+        "images": [
+          "demo/8-0.jpg",
+          "demo/8-1.jpg"
+        ],
+        "facts": [
+          "这支薄荷牙膏采用软管包装",
+          "蓝色旋盖可以朝下竖放",
+          "白色管身点缀着绿色波纹"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "8800100000000000010",
+    "title": "青柠地板清洁剂",
+    "category": "日用",
+    "keywords": "家居 清洁液 洗涤 瓷砖 清洁",
+    "price": 3990,
+    "coupon_price": 3590,
+    "reference": {
+      "label": "【Angelababy同款】沫檬地板清洁剂去污抛光瓷砖木地板专用清洁液",
+      "shop": "沫檬官方旗舰店",
+      "sales30": "10万+",
+      "rate": 30,
+      "url": "https://www.chanxuan.com/goods/gy00ik2UVNxS0dyRE9w9g5BYAynVjRN5.html",
+      "date": "2027-01-01"
+    },
+    "variants": [
+      {
+        "sku_id": "880010000000000001001",
+        "variant": "青柠香",
+        "images": [
+          "demo/9-0.jpg",
+          "demo/9-1.jpg"
+        ],
+        "facts": [
+          "这是一瓶青柠香地板清洁剂",
+          "深绿色瓶盖搭配浅色瓶身",
+          "正面标签带有柑橘图案"
+        ]
+      }
+    ]
+  },
+  {
+    "product_id": "3680291754062810351",
+    "title": "随行 Mini 蓝牙音箱",
+    "category": "数码",
+    "keywords": "音响 喇叭 便携",
+    "price": 12900,
+    "coupon_price": 9900,
+    "variants": [
+      {
+        "sku_id": "123456789012345678901",
+        "variant": "日落橙",
+        "images": [
+          "live-speaker-0.jpg",
+          "live-speaker-1.jpg"
+        ],
+        "facts": [
+          "这是日落橙配色的随行迷你蓝牙音箱",
+          "圆润的机身，搭配细密的前置网孔",
+          "音量和播放，三个按键都在顶部"
+        ]
+      }
+    ]
+  }
+]

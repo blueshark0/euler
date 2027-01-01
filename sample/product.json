@@ -1,0 +1,11 @@
+{
+  "source": "sample",
+  "product_id": "demo-001",
+  "sku_id": "demo-001-A",
+  "title": "桌面收纳盒",
+  "variant": "单只装",
+  "images": [{"id": "img01", "file": "box.jpg"}],
+  "facts": [
+    {"id": "f1", "text": "最大外尺寸为24×16×8厘米", "source": "示例规格表", "confirmed": false}
+  ]
+}

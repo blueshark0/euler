@@ -1,0 +1,10 @@
+studio.example.com {
+	request_body {
+		max_size 74MB
+	}
+	header {
+		Strict-Transport-Security "max-age=604800"
+		X-Frame-Options "DENY"
+	}
+	reverse_proxy 127.0.0.1:8108
+}

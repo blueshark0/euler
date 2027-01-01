@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f8f8">
+  <meta name="description" content="用自己的商品照片、真实卖点和中文口播，做一条带字幕和封面的竖屏短视频。">
+  <title>商品短视频</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header id="bar"></header>
+  <main id="app"><div class="loading" role="status">正在打开工作台…</div></main>
+  <footer id="footer"></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <input id="photos" type="file" accept="image/jpeg,image/webp,image/png" multiple hidden>
+  <input id="upload" type="file" accept="application/json,image/jpeg,image/webp,image/png" multiple hidden>
+  <input id="recording" type="file" accept="audio/mpeg,audio/wav,.mp3,.wav" hidden>
+  <noscript>请在浏览器中启用 JavaScript 后重新打开工作台。</noscript>
+</body>
+</html>

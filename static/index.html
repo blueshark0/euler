@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#145c4b">
+  <title>商品视频工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="frame bar-inner">
+      <a href="/" class="workspace-title">商品视频工作台</a>
+      <div class="tools">
+        <button class="plain" id="system" data-action="health">本机自检</button>
+        <button class="plain" id="history" data-action="history">历史任务</button>
+        <button id="create" data-action="new">＋ 新建任务</button>
+      </div>
+    </div>
+  </header>
+  <main class="frame" id="app"><div class="loading">正在打开本机工作台…</div></main>
+  <dialog id="dialog"><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <input id="upload" type="file" accept="application/json,image/jpeg,image/webp,image/png" multiple hidden>
+</body>
+</html>
